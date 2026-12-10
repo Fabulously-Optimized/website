@@ -18,7 +18,7 @@ export const redirects = [
   ["/mastodon", "https://floss.social/@fabulouslyoptimized"],
   ["/minecraft", "https://punktid.com/minecraft-java-bedrock?ref=robotkoer"],
   ["/modrinth", "https://modrinth.com/modpack/fabulously-optimized"],
-  ["/mods", "https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/INCLUDED-MODS.md#included-mods"],
+  ["/mods", "https://wiki.download.fo/included-mods"],
   ["/mrpack-to-zip", "https://fabulously-optimized.github.io/mrpack-to-zip/"],
   ["/rate", "https://alternativeto.net/software/fabulously-optimized/about/"],
   ["/terms", "https://wiki.download.fo/readme/disclaimers"],
