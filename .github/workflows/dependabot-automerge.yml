@@ -2,7 +2,7 @@
 name: Dependabot auto-merge (CI gated)
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 
 permissions:
